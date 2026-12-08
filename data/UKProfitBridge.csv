@@ -1,0 +1,6 @@
+﻿MarketKey,FiscalYear,StepOrder,Step,StepType,AmountGBPMillion,SourceURL
+UK,2025,1,Turnover,Total,291.74,https://find-and-update.company-information.service.gov.uk/company/00967403/filing-history
+UK,2025,2,Cost of sales,Change,-84.855,https://find-and-update.company-information.service.gov.uk/company/00967403/filing-history
+UK,2025,3,Gross profit,Subtotal,206.885,https://find-and-update.company-information.service.gov.uk/company/00967403/filing-history
+UK,2025,4,Net operating expenses,Change,-110.984,https://find-and-update.company-information.service.gov.uk/company/00967403/filing-history
+UK,2025,5,Operating profit,Total,95.901,https://find-and-update.company-information.service.gov.uk/company/00967403/filing-history
